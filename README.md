@@ -1,16 +1,10 @@
-[![Cristian Inojosa · Backend engineer in Madrid, Spain. An animated Madrid skyline at sunset.](./madrid.svg)](https://inojosacs.github.io/)
+[![Cristian Inojosa · Software engineer in Madrid, Spain. An animated Madrid skyline at sunset.](./madrid.svg)](https://inojosacs.github.io/)
 
 I build AI agents for healthcare as a full stack engineer at **Milu Health**. Previously, I designed event-driven microservices with Node.js, Kafka, and AWS Lambda on the API Integrations team at **Pearl AI**.
 
 [Portfolio](https://inojosacs.github.io/) · [LinkedIn](https://www.linkedin.com/in/cristian-inojosa/) · [Contest notebook](https://github.com/InojosaCS/cp-book)
 
-### Take a drive through Puerto Ordaz
-
-I built **Wayana**, a 3D game set in Puerto Ordaz, Venezuela. Race down Avenida Loefling, pick up passengers in Villa Colombia, or take charge of the city budget. It runs in your browser.
-
-[**Play in English**](https://inojosacs.github.io/wayana/en/) · [**Jugar en español**](https://inojosacs.github.io/wayana/) · [Source](https://github.com/InojosaCS/Wayana-source)
-
-### A puzzle for the road
+### A geometry puzzle
 
 You have `n` distinct points on a map. Can you tell in **O(n)** time whether two straight lines can cover them all?
 
